@@ -1,0 +1,9 @@
+Gym Walk & Run makes it easy to log your walks and runs on a treadmill.
+
+Save your distance, time, calories burned, notes, and photos in one place. You can also read the numbers from a photo of the treadmill display. On the home screen, see how many workouts you’ve logged this month, check your goals, and keep track of your streak. Revisit past workouts in the calendar or list, and use reports to see your total distance, compare weeks and months, and spot month-to-month trends.
+
+If you turn on Apple Health in Settings, you can also save your logged walks and runs to Apple Health.
+
+Pro is a one-time purchase, not a subscription. It lets you log more than 30 workouts, compare periods and view long-term trends, add photos without a limit, export to PDF or CSV, sync with iCloud, and remove ads.
+
+Your records are stored on your device. Apple Health is used only if you enable it in Settings. With Pro, iCloud sync starts automatically the next time you open the app.
